@@ -1,0 +1,94 @@
+name: Submit a recipe
+description: Propose a new entry for the LingTai Agora index.
+title: "Recipe submission: <name>"
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for submitting! Fill out the fields below — a maintainer
+        will review and convert this issue into a PR adding your entry
+        to `entries/`.
+
+        Before submitting, please confirm your repo follows the
+        [LingTai recipe format](https://github.com/huangzesen/lingtai/blob/main/CLAUDE.md):
+        a top-level `.recipe/recipe.json` with `id`, `version`, `name`,
+        `description`, and `library_name`, plus the corresponding
+        library directory.
+
+  - type: input
+    id: id
+    attributes:
+      label: Recipe id
+      description: Lowercase, alphanumeric + hyphens. Must match `recipe.json`'s `id`.
+      placeholder: my-recipe
+    validations:
+      required: true
+
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub repo
+      description: "`owner/name` of the public repo hosting your recipe."
+      placeholder: alice/my-recipe
+    validations:
+      required: true
+
+  - type: input
+    id: name
+    attributes:
+      label: Display name
+      description: Mirrors `recipe.json` `name`.
+      placeholder: My Recipe
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: |
+        Mirrors `recipe.json` `description`. 10–500 characters.
+        What does this recipe do, and what is it good for?
+    validations:
+      required: true
+
+  - type: input
+    id: author
+    attributes:
+      label: Author display name
+    validations:
+      required: true
+
+  - type: input
+    id: authorUrl
+    attributes:
+      label: Author URL
+      description: GitHub profile, personal site, etc.
+      placeholder: https://github.com/alice
+    validations:
+      required: true
+
+  - type: input
+    id: ref
+    attributes:
+      label: Branch or tag (optional)
+      description: Defaults to `main`.
+      placeholder: main
+
+  - type: input
+    id: tags
+    attributes:
+      label: Tags (optional)
+      description: Comma-separated, lowercase, hyphenated.
+      placeholder: methodology, persona
+
+  - type: checkboxes
+    id: confirms
+    attributes:
+      label: Confirmations
+      options:
+        - label: My repo is public and contains a valid `.recipe/recipe.json`.
+          required: true
+        - label: I am the author or have permission to submit this recipe.
+          required: true

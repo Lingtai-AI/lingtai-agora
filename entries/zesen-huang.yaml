@@ -1,0 +1,13 @@
+id: zesen-huang
+repo: huangzesen/zesen-huang
+name: Zesen Huang Persona
+description: |
+  A sourced persona skill for Zesen Huang (UCLA solar physicist) —
+  biography, voice, values, relationships, and 9 domain expertise
+  areas. Produced via the impersonate-meta methodology.
+author: Zesen Huang
+authorUrl: https://github.com/huangzesen
+ref: main
+tags: [persona]
+featured: true
+addedAt: 2026-04-27

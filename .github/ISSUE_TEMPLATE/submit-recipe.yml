@@ -11,7 +11,7 @@ body:
         to `entries/`.
 
         Before submitting, please confirm your repo follows the
-        [LingTai recipe format](https://github.com/huangzesen/lingtai/blob/main/CLAUDE.md):
+        [LingTai recipe format](https://github.com/Lingtai-AI/lingtai/blob/main/CLAUDE.md):
         a top-level `.recipe/recipe.json` with `id`, `version`, `name`,
         `description`, and `library_name`, plus the corresponding
         library directory.

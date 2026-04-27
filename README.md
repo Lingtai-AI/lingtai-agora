@@ -17,7 +17,7 @@ submodule).
 ## Submitting a recipe
 
 1. Publish your recipe to a public GitHub repo following the
-   [LingTai recipe format](https://github.com/huangzesen/lingtai/blob/main/CLAUDE.md)
+   [LingTai recipe format](https://github.com/Lingtai-AI/lingtai/blob/main/CLAUDE.md)
    (top-level `.recipe/` dotfolder + library directory).
 2. Open a [Submit-recipe issue](https://github.com/Lingtai-AI/lingtai-agora/issues/new?template=submit-recipe.yml).
 3. A maintainer reviews the submission and converts it into a PR
